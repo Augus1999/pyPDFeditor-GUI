@@ -12,7 +12,7 @@
 * Support 3 languages: English, 日本語 (Japanese), and 中文 (Traditional Chinese)
 * Fluent UI design (Icons used can be found [🔗here](https://fluenticons.co/))
 * Cross-platform support
-* Open-source and free to use under MIT licence
+* Source-available, copyleft and free to use under MIT+NC licence
 * Frameless Window on
   Windows ([Snap Layout](https://answers.microsoft.com/en-us/windows/forum/all/how-to-use-snap-layouts-and-snap-groups-in-windows/3213a6b6-5a33-4d40-bbce-e01388a40976)
   on Windows 11 is supported)
@@ -41,7 +41,7 @@ Python>=3.10
 
 ```text
 PyQt6>=6.7.0
-PyMuPDF>=1.28.0,<1.29.0
+PyMuPDF>=1.28.0,<2.0.0
 ```
 
 ## Install & Run
