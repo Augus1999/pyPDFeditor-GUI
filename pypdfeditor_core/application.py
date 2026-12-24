@@ -305,6 +305,7 @@ class Main(MainR):
                     opacity=opacity,
                     font_file=self.font_dir,
                     position=self.tab3.xy,
+                    overlay=self.tab3.overlay,
                 )
                 set_metadata0(doc=doc, author=self.Author)
                 try:
@@ -559,6 +560,7 @@ class Main(MainR):
                 opacity=opacity,
                 font_file=self.font_dir,
                 position=self.tab3.xy,
+                overlay=self.tab3.overlay,
             )
             self.tab3.table.clearContents()
             set_icon(widget=self.tab3, doc=doc)
