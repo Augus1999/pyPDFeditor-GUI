@@ -612,7 +612,7 @@ class MainR(QTabWidget):
         text.setReadOnly(True)
         text.setHtml("""
             <h1 style='color:#02554e;font-family:Verdana'>Welcome 🎃🎉</h1>
-            <p style='color:#333;font-family:Verdana;font-size:12pt'>Out [1]: Welcome to pyPDFeditor-GUI.</p>
+            <p style='color:#333;font-family:Verdana;font-size:12pt'>Out [1]: Fascism is no opinion but a crime. Every Fascist should be killed.</p>
             <p style='color:#333;font-family:Verdana;font-size:12pt'>Out [2]: ...</p>
             <p style='color:#333;font-family:Verdana;font-size:12pt'>Out [3]: STAND WITH UKRAINE 🇺🇦</p>
             <p style='color:#333;font-family:Verdana;font-size:12pt'>Out [4]: There's no place for United States now.</p>
