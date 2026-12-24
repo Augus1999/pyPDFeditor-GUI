@@ -699,17 +699,18 @@ def remove_invalid_xref_key(metadata: Dict[str, str]) -> Dict[str, str]:
     return metadata
 
 
-def set_metadata0(doc: Doc, author: Optional[str]) -> None:
+def set_metadata0(doc: Doc, author: Optional[str], version: str) -> None:
     """
     set defeat metadata
 
     :param doc: fitz Document
     :param author: str or None
+    :param version: the version of pyPDFEditor-GUI
     :return: None
     """
     _time = time.localtime(time.time())
     metadata = doc.metadata
-    metadata["producer"] = "pyPDFEditor-GUI"
+    metadata["producer"] = f"pyPDFEditor-GUI {version}"
     metadata["modDate"] = "D:" + "".join(
         (
             str(_time[0]),  # YYYY
@@ -728,7 +729,12 @@ def set_metadata0(doc: Doc, author: Optional[str]) -> None:
 
 
 def set_metadata1(
-    metadata: Dict[str, str], title: str, author: str, subject: str, keywords: str
+    metadata: Dict[str, str], 
+    title: str, 
+    author: str, 
+    subject: str, 
+    keywords: str,
+    version: str,
 ) -> Dict[str, str]:
     """
     set metadata to pdf document
@@ -738,10 +744,11 @@ def set_metadata1(
     :param author: author
     :param subject: subject
     :param keywords: keywords
+    :param version: the version of pyPDFEditor-GUI
     :return: a dict -> metadata
     """
     _time = time.localtime(time.time())
-    metadata["producer"] = "pyPDFEditor-GUI"
+    metadata["producer"] = f"pyPDFEditor-GUI {version}"
     metadata["modDate"] = "D:" + "".join(
         (
             str(_time[0]),  # YYYY
