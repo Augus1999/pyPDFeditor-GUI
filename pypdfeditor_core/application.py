@@ -249,7 +249,9 @@ class Main(MainR):
             doc0 = copy(self.tab1.book_list[0])
             for item in self.tab1.book_list[1:]:
                 doc0.insert_pdf(item)
-            set_metadata0(doc=doc0, author=self.Author)
+            set_metadata0(
+                doc=doc0, author=self.Author, version=self.__version__
+            )
             file_name, ok = save(self, ".pdf")
             if ok:
                 try:
@@ -270,7 +272,9 @@ class Main(MainR):
             doc0 = copy(self.tab2.book)
             doc0.select(self.tab2.book_list)
             file_name, ok = save(self, ".pdf")
-            set_metadata0(doc=doc0, author=self.Author)
+            set_metadata0(
+                doc=doc0, author=self.Author, version=self.__version__
+            )
             if ok:
                 try:
                     doc0.save(file_name, garbage=1)
@@ -307,7 +311,9 @@ class Main(MainR):
                     position=self.tab3.xy,
                     overlay=self.tab3.overlay,
                 )
-                set_metadata0(doc=doc, author=self.Author)
+                set_metadata0(
+                    doc=doc, author=self.Author, version=self.__version__
+                )
                 try:
                     doc.save(
                         file_name,
@@ -343,6 +349,7 @@ class Main(MainR):
                 author=author,
                 subject=subject,
                 keywords=keywords,
+                version=self.__version__
             )
             doc.set_toc(toc)
             doc.xref_set_key(-1, "Info", "null")  # remove all original xref
