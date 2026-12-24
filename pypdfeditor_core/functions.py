@@ -156,6 +156,7 @@ def add_watermark(
     font_file: str,
     opacity: Union[float, int, str] = 0.5,
     position: Tuple[int, int] = (0, 0),
+    overlay: bool = False,
 ) -> Union[Doc, Document]:
     """
     add watermark
@@ -168,6 +169,7 @@ def add_watermark(
     :param font_file: font file location
     :param opacity: opacity of the watermark; range from 0.0 to 1.0
     :param position: position of the watermark
+    :param overlay: `True` => watermark above main texts
     :return: fitz.Document or Doc
     """
     try:
@@ -206,7 +208,7 @@ def add_watermark(
             ),
             morph=(pos0, Matrix(rotate)),
         )
-        shape.commit(overlay=False)
+        shape.commit(overlay=overlay)
     return doc
 
 
@@ -643,11 +645,16 @@ def _set_watermark_pos(main: QWidget) -> None:
     :param main: main widget
     :return: None
     """
+    t = "Set watermark position: x,y,z\n z = T: watermark above the main text"
     pos_str, _ = QInputDialog.getText(
-        main, " ", "Set watermark position: x,y", flags=QtCore.Qt.WindowType.Dialog
+        main, " ", t, flags=QtCore.Qt.WindowType.Dialog
     )
     if _:
         pos = pos_str.strip().split(",")
+        try:
+            main.tab3.overlay = pos[2].lower() == "t"
+        except IndexError:
+            pass
         try:
             main.tab3.xy = (int(pos[0]), int(pos[1]))
         except ValueError:
