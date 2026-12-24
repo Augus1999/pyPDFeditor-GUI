@@ -85,6 +85,7 @@ class Main(MainR):
         self.tab4.book = None
         self.tab4.metadata = None
         self.tab3.xy = (0, 0)
+        self.tab3.overlay = False
         self.tab1.w_col, self.tab1.w_row = 4, 1
         self.tab2.w_row, self.tab2.w_col = 2, 4
         self.tab3.w_row, self.tab3.w_col = 1, 1
