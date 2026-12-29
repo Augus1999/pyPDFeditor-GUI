@@ -43,7 +43,7 @@ setup(
         "pypdfeditor_core": "pypdfeditor_core",
         "pypdfeditor_core.icons": "pypdfeditor_core/icons",
     },
-    license="LicenseRef-MITNC-1.0",
+    license="LicenseRef-MITNC-1.1",
     python_requires=">=3.11",
     install_requires=["pymupdf-lite>=2.0.0", "PyQt6>=6.7.0"],
     url="https://github.com/Augus1999/pyPDFeditor-GUI/",
