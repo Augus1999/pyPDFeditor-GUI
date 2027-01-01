@@ -79,7 +79,7 @@ class SwitchBtn(QWidget):
         self.endX = 0
         self.timer = QtCore.QTimer(self)
         self.timer.timeout.connect(self.update_value)
-        self.setFont(QFont("calibri", 14))
+        self.setFont(QFont(None, 14))
 
     def setStyleSheet(self, style_sheet: Optional[str]) -> None:
         """

@@ -29,8 +29,7 @@ TAB_STYLE = f"""
         border:none;
         color:{TEXT_COLOUR};
         background-color:{LIGHT_COLOUR};
-        font-size:12pt;
-        font-family:Verdana,Microsoft YaHei UI,PingFang SC}}
+        font-size:12pt}}
         QTabWidget{{
         border:none;
         border-radius:5px;
@@ -39,7 +38,6 @@ TAB_STYLE = f"""
 COMBO_BOX_STYLE = f"""
         QComboBox{{
         font-size:14pt;
-        font-family:Verdana,Microsoft YaHei UI,PingFang SC;
         border-radius:5px;
         background-color:{MAIN_COLOUR};
         color:{LIGHT_COLOUR}}}
@@ -73,8 +71,7 @@ TEXTEDIT_STYLE = f"""
         border-bottom-left-radius:0px;
         border-bottom-right-radius:0px;
         background-color:{MAIN_COLOUR};
-        color:{LIGHT_COLOUR};
-        font-family:Verdana,Microsoft YaHei UI,PingFang SC}}
+        color:{LIGHT_COLOUR}}}
         QScrollBar:vertical{{
         border:none;
         border-top-right-radius:4px;
@@ -103,8 +100,7 @@ LINE_EDIT_STYLE = f"""
         font-size:12pt;
         border-radius:10px;
         background-color:{MAIN_COLOUR};
-        color:{LIGHT_COLOUR};
-        font-family:Verdana,Microsoft YaHei UI,PingFang SC}}
+        color:{LIGHT_COLOUR}}}
         QLineEdit:focus{{
         border:2px solid {COMP_COLOUR}}}
         """
@@ -172,8 +168,7 @@ LABEL_STYLE = f"""
         QLabel{{
         border:none;
         border-radius:10px;
-        font-size:12pt;
-        font-family:Verdana,Microsoft YaHei UI,PingFang SC;
+        font-size:14pt;
         color:{TEXT_COLOUR};
         background-color:transparent}}
         """
@@ -186,8 +181,7 @@ BGC_STYLE = f"""
         border:none;
         color:{TEXT_COLOUR};
         background-color:{LIGHT_COLOUR};
-        font-size:12pt;
-        font-family:Verdana,Microsoft YaHei UI,PingFang SC}}
+        font-size:14pt}}
         """
 SWITCH_STYLE = f"""
         SwitchBtn:on{{
