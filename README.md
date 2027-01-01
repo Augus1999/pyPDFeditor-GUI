@@ -36,12 +36,12 @@
 ## Requirements 🧩
 
 ```text
-Python>=3.10
+Python>=3.11
 ```
 
 ```text
 PyQt6>=6.7.0
-PyMuPDF>=1.28.0,<2.0.0
+pymupdf-lite>=2.0.0
 ```
 
 ## Install & Run
